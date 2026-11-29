@@ -8,9 +8,5 @@ Building toward ML/AI engineering, with solid software engineering skills alongs
 **Stack**
 Python · Java · C++ · NumPy · Pandas · Scikit-learn · Flask · FastAPI · React
 
-**Selected projects**
-- DeepSeal Enterprise: one line on what it does, with a link
-- TrustLens_AI: one line on what it does, with a link
-
 **Find me**
-[LinkedIn](your-link) · [LeetCode](https://leetcode.com/SivasuryaPK)
+[LinkedIn](www.linkedin.com/in/siva-surya-p-k-a3334a37a) · [LeetCode](https://leetcode.com/SivasuryaPK)
