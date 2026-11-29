@@ -7,6 +7,3 @@ Building toward ML/AI engineering, with solid software engineering skills alongs
 
 **Stack**
 Python · Java · C++ · NumPy · Pandas · Scikit-learn · Flask · FastAPI · React
-
-**Find me**
-[LinkedIn](www.linkedin.com/in/siva-surya-p-k-a3334a37a) · [LeetCode](https://leetcode.com/SivasuryaPK)
