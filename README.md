@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Siva Surya 👋
+B.Tech AI & Data Science student at SKCET, Coimbatore (2025–2029).
+Building toward ML/AI engineering, with solid software engineering skills alongside.
 
-<!--
-**SIVASURYAPK/sivasuryapk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Currently building**
+- [ASCEND](https://github.com/SIVASURYAPK/Project-ASCEND): football analytics, starting with an xG model
 
-Here are some ideas to get you started:
+**Stack**
+Python · Java · C++ · NumPy · Pandas · Scikit-learn · Flask · FastAPI · React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected projects**
+- DeepSeal Enterprise: one line on what it does, with a link
+- TrustLens_AI: one line on what it does, with a link
+
+**Find me**
+[LinkedIn](your-link) · [LeetCode](https://leetcode.com/SivasuryaPK)
